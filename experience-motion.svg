@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 96 96" role="presentation">
+<defs>
+<linearGradient id="bg" x2=".85" y2="1"><stop stop-color="#312558"/><stop offset="1" stop-color="#0b1122"/></linearGradient>
+<linearGradient id="li" x2=".78" y2="1"><stop stop-color="#f0fbff"/><stop offset=".4" stop-color="#dcc5ff"/><stop offset="1" stop-color="#9674ff"/></linearGradient>
+<radialGradient id="g"><stop stop-color="#9674ff" stop-opacity=".38"/><stop offset="1" stop-color="#9674ff" stop-opacity="0"/></radialGradient>
+</defs>
+<style>@media (prefers-reduced-motion:no-preference){
+.trace{animation:dash 4.8s ease-in-out infinite}
+.cursor{animation:blink 1.75s ease-in-out infinite}
+.type{animation:type 4.5s ease-in-out infinite}
+.move{animation:pan 5.2s ease-in-out infinite}
+.iris{animation:iris 5.2s ease-in-out infinite;transform-origin:48px 48px}
+.sound{animation:audio 1.2s ease-in-out var(--delay,0s) infinite alternate;transform-origin:0px 48px}
+}
+@keyframes dash{0%,6%{stroke-dashoffset:40}40%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:-40}}
+@keyframes type{0%,14%,100%{transform:translateX(-9px)}40%,85%{transform:translateX(6px)}}
+@keyframes blink{0%,50%,100%{opacity:1}70%{opacity:.05}}
+@keyframes pan{0%,10%,100%{transform:translate(-5px,2px)}48%,60%{transform:translate(5px,-3px)}}
+@keyframes iris{0%,12%,100%{transform:scale(1)}44%,55%{transform:scale(.86)}}
+@keyframes audio{0%{transform:scaleY(.45)}100%{transform:scaleY(1.12)}}</style>
+<rect x="1.2" y="1.2" width="93.6" height="93.6" rx="24" fill="url(#bg)" stroke="url(#li)" stroke-opacity=".54" stroke-width="2.4"/>
+<circle cx="48" cy="48" r="46" fill="url(#g)"/>
+<g fill="none" stroke="#dcc5ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.3"><g class="iris"><path d="M18 36v-9q0-8 8-8h10m24 0h10q8 0 8 8v9M18 60v9q0 8 8 8h10m24 0h10q8 0 8-8v-9" stroke="url(#li)" stroke-width="5.8"/></g>
+<g class="move"><path d="M48 29l18 10v19L48 68 30 58V39Z" fill="#463379" stroke-width="4.5"/><path d="m31 40 17 10 17-10m-17 10v17" stroke="#f4f0ff" stroke-width="4"/></g></g>
+</svg>

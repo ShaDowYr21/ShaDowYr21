@@ -110,17 +110,34 @@ Frame 29 confirms the release. It could already have happened while the view was
 
 </details>
 
-## Engineering work
+## Engineering experience
 
-**Mercor · Benchmark engineering and review**  
-I design data engineering tasks, write Python verifiers and replay agent runs with authors to distinguish model failures from grading errors.
+<p><img src="./experience-review.svg" alt="" align="center" width="42"> &nbsp; <strong>Mercor</strong> &nbsp;·&nbsp; Benchmark Engineer and Reviewer (contract)</p>
 
-**Handshake AI · AI Fellowship**  
-I built Terminal-Bench tasks with reference solutions and reproducible Docker and Harbor environments.
+I design data engineering tasks for coding agents and write Python tests to grade their work. In office hours, I replay runs with authors to see whether the agent missed a requirement, the instructions were unclear or a test rejected a valid solution.
 
-**GiantMind Solutions and Ethara AI · Robotics and multimodal evaluation**  
-I trained annotators at GiantMind to distinguish deliberate grasps from incidental contact in footage from wearable cameras. At Ethara I evaluated image, video and audio data.
+<p><img src="./experience-terminal.svg" alt="" align="center" width="42"> &nbsp; <strong>Handshake AI</strong> &nbsp;·&nbsp; AI Fellow</p>
 
-**Open source** &nbsp; [Gandalf the Grader](https://github.com/Handshake-AI-Research/gandalf-the-grader/pull/50) &nbsp; · &nbsp; [Harbor ATIF](https://github.com/harbor-framework/atif/pull/44) &nbsp; · &nbsp; [SWE-Bench++](https://github.com/TuringEnterprises/SWE-Bench-plus-plus/pull/7)
+I built Terminal-Bench tasks with Python reference solutions and automated checks. I used Docker and Harbor to make each run reproducible. I also adapted English prompts into Hindi, preserving the speaker’s tone.
+
+<p><img src="./experience-motion.svg" alt="" align="center" width="42"> &nbsp; <strong>GiantMind Solutions</strong> &nbsp;·&nbsp; AI Video Annotation Reviewer</p>
+
+I started as an annotator working on robotics footage from wearable cameras. As a reviewer, I trained annotators to spot the frame where a hand takes control of an object, even when the fingers touched it several frames earlier.
+
+<p><img src="./experience-audio.svg" alt="" align="center" width="42"> &nbsp; <strong>Ethara AI</strong> &nbsp;·&nbsp; AI Evaluation Intern</p>
+
+I reviewed images, video and audio for AI training. I mentored interns and led sessions where we compared labels on the same video frames, discussed disagreements and documented cases the guidelines didn’t cover.
+
+### Open source contributions
+
+* [Gandalf the Grader](https://github.com/Handshake-AI-Research/gandalf-the-grader/pull/50) · Clear the previous score when a new grading run fails.
+* [Harbor ATIF](https://github.com/harbor-framework/atif/pull/44) · Keep each Codex subagent linked to its parent session.
+* [SWE-Bench++](https://github.com/TuringEnterprises/SWE-Bench-plus-plus/pull/7) · Rebuild evaluation reports from the tests run after a patch.
 
 **Education** &nbsp; B.Tech in Computer Science and Engineering · UIT RGPV, Shivpuri
+
+## Upcoming project
+
+<img src="./translation-glasses.svg" width="100%" alt="Translation glasses · Research ongoing. A concept showing spoken directions translated from Spanish into English.">
+
+I can learn to ask for directions before a trip. What I can’t rehearse is the answer. I’m exploring whether smart glasses could translate speech into live captions quickly enough for two people who don’t share a language to keep talking face to face.
