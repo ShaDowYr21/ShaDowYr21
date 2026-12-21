@@ -1,124 +1,126 @@
-<img width="100%" src="./studio.gif" alt="Jalaj Parashar, AI benchmark engineer working on data engineering and robotics. A pixel art coding studio at night.">
+<img src="./banner.svg" width="100%" alt="Jalaj Parashar · AI benchmark engineer">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jalaj-parashar-561439239/"><img width="32%" src="./linkedin.svg" alt="LinkedIn"></a>
-  <a href="https://shadowyr21.github.io/gem-automation-tool/"><img width="32%" src="./demo.svg" alt="Try my GeM catalogue demo"></a>
-  <a href="https://leetcode.com/u/shadowyrr/"><img width="32%" src="./leetcode.svg" alt="LeetCode"></a>
+  <a href="https://www.linkedin.com/in/jalaj-parashar-561439239/"><img src="./linkedin.svg" width="22" height="22" align="center" alt="LinkedIn"> &nbsp;<strong>LinkedIn</strong></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/shadowyr/"><img src="./instagram.svg" width="22" height="22" align="center" alt="Instagram"> &nbsp;<strong>Instagram</strong></a>
 </p>
 
-I build benchmarks for coding agents. When a score looks wrong, I replay the run. **Did the agent miss a requirement, or did the grader miss a valid solution?**
+I build benchmarks for coding agents and review data for robotics. My favourite part of a review is finding the moment a convincing answer stops matching the evidence.
 
-<img src="./numbers.svg" width="100%" alt="Mercor: 140+ hours reviewing benchmarks and four of four data engineering tasks merged. Handshake: 20 Terminal-Bench submissions.">
+## Take the reviewer’s seat
 
-## 01 · Can you fix the inventory?
-
-West sends four units to East at 10:00. The transfer is immediate. Each warehouse counts its stock at a different time.
-
-<img width="100%" src="./transfer.svg" alt="West counts at 11:00. Four units move from West to East at 10:00. East counts at 09:00.">
-
-**Which count needs adjusting?** Pick an answer.
+Open a case, make your call, then expand your answer to see how I’d grade it.
 
 <details>
-<summary><b>A</b> &nbsp; Subtract four from West</summary>
+<summary><picture><img src="./agent.svg" width="92%" align="center" alt="Review an AI agent’s inventory report"></picture></summary>
 
-West counted at 11:00, an hour after the goods left. Subtracting four again would record the same shipment twice.
+### A correct total can hide a broken pipeline
+
+A warehouse counted **40 units at 09:00**. The count includes everything that happened up to that moment. An agent has to report stock at noon and list the records behind its answer.
+
+Only use records published by noon. A later revision of the same event replaces the earlier one. Count retries once. B1 and B2 are revisions of event B.
+
+| Record | Event time | Published | Units |
+| :--- | :--- | :--- | ---: |
+| A1 | 08:55 | 09:12 | −3 |
+| B1 | 09:30 | 09:31 | −8 |
+| B1 | 09:30 | 09:33 | −8 |
+| B2 | 09:30 | 11:04 | −5 |
+| C1 | 11:20 | 12:04 | +6 |
+
+**The agent reports 35 units using A1, B1 and C1.** Which verdict would you give?
+
+<details>
+<summary><strong>Pass</strong> · The arithmetic checks out</summary>
+
+The sum works, but the evidence fails. A1 was already in the count, B1 was superseded and C1 wasn’t available at noon. Those errors happen to cancel out.
 
 </details>
 
 <details>
-<summary><b>B</b> &nbsp; Add four to East</summary>
+<summary><strong>Reject</strong> · The stock should be 41</summary>
 
-**Exactly.** East counted at 09:00, before the delivery. West’s count already reflects the transfer. Each warehouse needs its own cutoff.
-
-[See the full PipelineBench task and tests](https://github.com/joakimarvidsson/pipelinebench/pull/9)
+That includes C1. The event happened before noon, but the warehouse didn’t publish it until 12:04. A report built with the information available at noon cannot use it.
 
 </details>
 
 <details>
-<summary><b>C</b> &nbsp; Adjust both warehouses</summary>
+<summary><strong>Reject</strong> · Keep 35 and change the records</summary>
 
-That would work if both counts happened before the transfer. Here it leaves West four units short. This is the bug I wanted the test to catch.
+**That’s my verdict.** Only B2 belongs in the calculation. The opening count already includes A1, both copies of B1 are obsolete and C1 arrived too late. The result is 40 − 5 = 35.
+
+I’d test the selected record IDs separately from the total. Then I’d move C1’s publication to 11:59 and check that the result becomes 41.
 
 </details>
-
-## 02 · Would you trust this score?
-
-Two runs share a results folder. The first earns a perfect score. The second finishes with three unresolved criteria.
-
-<img src="./grader.svg" width="100%" alt="Run one saved 1.000. Run two has three unresolved criteria. The file still says 1.000.">
-
-<details>
-<summary><b>Keep the score</b> &nbsp; The file looks valid</summary>
-
-The file contains a valid number, but it came from the first run. A grader has to check which run produced the evidence.
 
 </details>
 
 <details>
-<summary><b>Clear the old score</b> &nbsp; See the result after my fix</summary>
+<summary><picture><img src="./robot.svg" width="92%" align="center" alt="Label a jar handoff in a robotics video"></picture></summary>
 
-<img width="100%" src="./fixed.svg" alt="After the fix the stale reward file is gone, the latest diagnostics remain and the regression test passes.">
+### When did the right hand take control?
 
-The second run never produced a score. The file belongs to the first run. Returning zero would also be misleading because a failed evaluation tells us nothing about the agent’s performance.
+Someone passes a jar from their left hand to their right. The view is briefly blocked. **Label the start of the right grasp and the release of the left hand.** The two hands can hold the jar at the same time.
 
-I tested this with a mock judge in both batch and individual modes. The regression failed before the fix. All 190 tests in the three suites I ran passed afterwards. [Read the Gandalf patch](https://github.com/Handshake-AI-Research/gandalf-the-grader/pull/50/files).
+For this exercise, a grasp needs closed fingers moving with the jar for **three consecutive visible frames**. Mark the first frame of that run. Release is the first frame without a hold. If you can’t see it happen, give the narrowest possible range.
 
-</details>
+<img src="./handoff.svg" width="100%" alt="Left holds through frame 24. Right closes and moves with the jar at 12–13, opens at 14–16 and closes again at 17. It starts moving with the jar at 20. The view is blocked at 25–28. At 29–32 only the right hand holds it.">
 
-## 03 · When does a touch become a grasp?
+“Right tracks jar” means the hand moves with the jar. Each column covers the full range printed above it.
 
-A hand brushes a coffee cup, then grasps a knife and a jam jar. **Would you label the cup?**
-
-<img width="100%" src="./grasp.svg" alt="Illustrated annotation timeline showing one brief touch on the cup, followed by grasps of the knife and the jam jar.">
+**Choose the right grasp onset**
 
 <details>
-<summary><b>See how I review the footage</b></summary>
+<summary>Frame 12 or 17 · First contact or renewed closure</summary>
 
-I’d leave the cup out of the grasp labels. I replay the frames just after contact. The fingers keep moving past the cup. They close around the knife and then the jar. Labelling the cup as a grasp would teach the robot a step the person never took.
-
-I used Python and Pandas to organise action boundaries, PostgreSQL to trace labels back to segments and Matplotlib to inspect coverage.
+Frames 12 and 13 give only two matching frames before the hand opens. At 17 the fingers close again, but the hand doesn’t move with the jar until 20.
 
 </details>
-
-## Open source contributions
-
-| Pull request | What I changed |
-| --- | --- |
-| [Handshake · Gandalf #50](https://github.com/Handshake-AI-Research/gandalf-the-grader/pull/50) | Cleared an old reward when a fresh grading attempt exhausts its retries. |
-| [Harbor · ATIF #44](https://github.com/harbor-framework/atif/pull/44) | Recovered parent IDs so a Codex subagent log doesn’t look like a second main session. |
-| [Turing · SWE-Bench++ #7](https://github.com/TuringEnterprises/SWE-Bench-plus-plus/pull/7) | Fixed report regeneration so it reads the test log produced after applying the patch. |
 
 <details>
-<summary><b>More projects</b> &nbsp; Loans, shipments and a live catalogue tool</summary>
+<summary>Frame 20 · Start of sustained control</summary>
 
-- [BankerToolBench](https://github.com/Handshake-AI-Research/bankertoolbench/pull/17) · I checked a monthly loan balance calculation with an independent formula and tested loans exactly 30 and 90 days overdue.
-- [Shipment reconciliation](https://github.com/scaleapi/terminal-bench-3-public/pull/1) · I matched invoice revisions to shipment scans and tested the program on a second manifest.
-- [GeM seller preparation tool](https://github.com/ShaDowYr21/gem-automation-tool) · My independent browser tool flags missing catalogue data and exports drafts to CSV. [Try it live](https://shadowyr21.github.io/gem-automation-tool/).
+**Yes.** Frames 20, 21 and 22 establish the grasp. I mark 20 because the label records when the action began. Both hands are holding the jar through frame 24.
 
 </details>
-
-## Where I’ve worked
-
-**Mercor · Benchmark Engineer & Reviewer**  
-I’ve spent **140+ hours** reviewing benchmarks and tracing unexpected scores. All **four data engineering tasks** I authored were merged. I also help authors debug their graders during office hours.
-
-**Handshake AI · AI Fellow**  
-I submitted **20 Terminal-Bench tasks** across 12 technical areas, with Docker environments, Python reference solutions and automated checks. I also completed 82 localisation tasks from English into Hindi, all accepted.
-
-**GiantMind Solutions · Robotics Data Reviewer**  
-I started as an annotator and became a reviewer. I spent **120 hours** working with footage from wearable cameras and trained **eight annotators** to resolve ambiguous actions.
 
 <details>
-<summary><b>Ethara AI, education and tools</b></summary>
+<summary>Frame 22 · First moment with enough evidence</summary>
 
-At **Ethara AI**, I reviewed 1,500+ images, 300+ videos and 50+ audio samples, and mentored four interns in model evaluation.
-
-**B.Tech in Computer Science and Engineering** · UIT RGPV, Shivpuri · 2022–2026
-
-**Tools** · Python, SQL, PostgreSQL, Pandas, Docker, Harbor, Linux, Git, Bash, JavaScript and TypeScript.
+Frame 22 confirms the grasp. Starting the label there would drop the first two frames of the action.
 
 </details>
 
----
+**Choose the left release**
 
-**Open to paid work** in AI evaluation, Python tooling and data engineering. [Let's talk on LinkedIn ↗](https://www.linkedin.com/in/jalaj-parashar-561439239/).
+<details>
+<summary>Frame 29 · First visible frame with the hand off</summary>
+
+Frame 29 confirms the release. It could already have happened while the view was blocked, so an exact timestamp would claim more than the video shows.
+
+</details>
+
+<details>
+<summary>Frames 25 through 29 · Report an interval</summary>
+
+**Yes.** The last confirmed hold is at 24. The first confirmed absence is at 29. Any frame from 25 through 29 could be the first without a hold, including 29 itself.
+
+</details>
+
+</details>
+
+## Engineering work
+
+**Mercor · Benchmark engineering and review**  
+I design data engineering tasks, write Python verifiers and replay agent runs with authors to distinguish model failures from grading errors.
+
+**Handshake AI · AI Fellowship**  
+I built Terminal-Bench tasks with reference solutions and reproducible Docker and Harbor environments.
+
+**GiantMind Solutions and Ethara AI · Robotics and multimodal evaluation**  
+At GiantMind I reviewed footage from wearable cameras and trained annotators to distinguish a grasp from incidental contact. At Ethara I evaluated image, video and audio data.
+
+**Open source** &nbsp; [Gandalf the Grader](https://github.com/Handshake-AI-Research/gandalf-the-grader/pull/50) &nbsp; · &nbsp; [Harbor ATIF](https://github.com/harbor-framework/atif/pull/44) &nbsp; · &nbsp; [SWE-Bench++](https://github.com/TuringEnterprises/SWE-Bench-plus-plus/pull/7)
+
+**Education** &nbsp; B.Tech in Computer Science and Engineering · UIT RGPV, Shivpuri

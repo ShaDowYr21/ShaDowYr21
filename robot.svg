@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 174" width="1000" height="174" role="img" aria-label="Label a handoff">
+ <defs>
+ <linearGradient id="bg"><stop stop-color="#12384a"/><stop offset=".83" stop-color="#111a31"/></linearGradient>
+ <linearGradient id="edge" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#c4fff9"/><stop offset=".64" stop-color="#8aebde"/><stop offset="1" stop-color="#209695"/></linearGradient>
+ <radialGradient id="h"><stop stop-color="#209695" stop-opacity=".66"/><stop offset="1" stop-color="#12384a" stop-opacity="0"/></radialGradient>
+ <clipPath id="clip"><rect x="1" y="1" width="998" height="172" rx="20"/></clipPath>
+ </defs>
+ <style> @media(prefers-reduced-motion:no-preference){
+ .spin{animation:rotate 18s infinite linear;transform-origin:103px 87px} .pulse{animation:breathe 2.4s ease-in-out infinite alternate}
+ .move{animation:bob 3s ease-in-out infinite alternate}.scan{animation:scan 3s ease-in-out infinite alternate} .enter{animation:hint 3.2s ease-in-out infinite}
+ }
+ @keyframes rotate{to{transform:rotate(360deg)}}@keyframes breathe{0%{opacity:.35}100%{opacity:.95}}
+ @keyframes hint{0%,50%,100%{transform:translateY(0)}75%{transform:translateY(5px)}}
+ @keyframes bob{from{transform:translateY(-4px)}to{transform:translateY(5px)}}
+ @keyframes scan{from{transform:translateY(0)}to{transform:translateY(60px)}}
+ </style>
+ <g clip-path="url(#clip)">
+ <rect width="1000" height="174" fill="url(#bg)"/>
+ <ellipse cx="104" cy="87" rx="145" ry="135" fill="url(#h)"/>
+ <g stroke="#8aebde" fill="none" stroke-opacity=".15"><path d="M500 194 C700 141 707 206 879 -20"/><path d="M513 194 C710 135 714 197 892 -20"/><path d="M526 194 C720 129 721 188 905 -20"/><path d="M539 194 C730 123 728 179 918 -20"/><path d="M552 194 C740 117 735 170 931 -20"/><path d="M565 194 C750 111 742 161 944 -20"/><path d="M578 194 C760 105 749 152 957 -20"/><path d="M591 194 C770 99 756 143 970 -20"/><path d="M604 194 C780 93 763 134 983 -20"/><path d="M617 194 C790 87 770 125 996 -20"/><path d="M630 194 C800 81 777 116 1009 -20"/><path d="M643 194 C810 75 784 107 1022 -20"/><path d="M656 194 C820 69 791 98 1035 -20"/><path d="M669 194 C830 63 798 89 1048 -20"/><path d="M682 194 C840 57 805 80 1061 -20"/><path d="M695 194 C850 51 812 71 1074 -20"/><path d="M708 194 C860 45 819 62 1087 -20"/><path d="M721 194 C870 39 826 53 1100 -20"/></g><g fill="none" stroke="url(#edge)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M47 61V44q0-10 10-10h19M128 34h20q10 0 10 10v17M158 113v17q0 10-10 10h-20M76 140H57q-10 0-10-10v-17"/>
+  <g class="move"><path d="M83 54h40v10l10 10v43q0 8-8 8H81q-8 0-8-8V74l10-10Z" fill="#1a414f"/><rect x="79" y="49" width="48" height="14" fill="#85eee8" fill-opacity=".38" rx="4"/>
+  <path d="M74 82h58v26H74Z" fill="#4ec9be" fill-opacity=".31"/><path d="M92 96l8 6 14-15" stroke="#e0fffd"/></g>
+  <g class="scan"><path d="M50 57H155" stroke="#7ffff2" stroke-width="9" opacity=".2"/><path d="M50 57H155" stroke-width="2" stroke="#cbfffd"/></g></g>
+ <g font-family="Arial, Helvetica, sans-serif">
+ <text x="211" y="66" fill="#8aebde" font-size="30" font-weight="500">Robotics</text>
+ <text x="209" y="126" fill="#f5f8ff" font-size="50" letter-spacing="-1.4" font-weight="bold">Label a handoff</text></g>
+ <circle cx="918" cy="87" r="37" fill="#209695" fill-opacity=".12" stroke="#8aebde" stroke-opacity=".62" stroke-width="2"/>
+ <path class="enter" d="M903 81l15 14 15-14" fill="none" stroke="#c4fff9" stroke-linecap="round" stroke-width="4" stroke-linejoin="round"/>
+ </g><rect x="1" y="1" width="998" height="172" rx="20" fill="none" stroke="#8aebde" opacity=".32" stroke-width="2"/></svg>
