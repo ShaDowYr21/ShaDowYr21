@@ -1,12 +1,12 @@
 <img src="./banner.svg" width="100%" alt="Jalaj Parashar · AI benchmark engineer">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jalaj-parashar-561439239/"><img src="./linkedin.svg" width="22" height="22" align="center" alt="LinkedIn"> &nbsp;<strong>LinkedIn</strong></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/shadowyr/"><img src="./instagram.svg" width="22" height="22" align="center" alt="Instagram"> &nbsp;<strong>Instagram</strong></a>
+  <a href="https://www.linkedin.com/in/jalaj-parashar-561439239/"><img src="./link-linkedin.svg" width="142" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="https://www.instagram.com/shadowyr/"><img src="./link-instagram.svg" width="142" alt="Instagram"></a>
 </p>
 
-I build benchmarks for coding agents and review data for robotics. My favourite part of a review is finding the moment a convincing answer stops matching the evidence.
+I build benchmarks for coding agents and review data for robotics. I’ve turned two of my favourite review problems into short cases you can try here.
 
 ## Take the reviewer’s seat
 
@@ -119,7 +119,7 @@ I design data engineering tasks, write Python verifiers and replay agent runs wi
 I built Terminal-Bench tasks with reference solutions and reproducible Docker and Harbor environments.
 
 **GiantMind Solutions and Ethara AI · Robotics and multimodal evaluation**  
-At GiantMind I reviewed footage from wearable cameras and trained annotators to distinguish a grasp from incidental contact. At Ethara I evaluated image, video and audio data.
+I trained annotators at GiantMind to distinguish deliberate grasps from incidental contact in footage from wearable cameras. At Ethara I evaluated image, video and audio data.
 
 **Open source** &nbsp; [Gandalf the Grader](https://github.com/Handshake-AI-Research/gandalf-the-grader/pull/50) &nbsp; · &nbsp; [Harbor ATIF](https://github.com/harbor-framework/atif/pull/44) &nbsp; · &nbsp; [SWE-Bench++](https://github.com/TuringEnterprises/SWE-Bench-plus-plus/pull/7)
 
