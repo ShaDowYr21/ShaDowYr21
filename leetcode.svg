@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="84" viewBox="0 0 336 84" role="img" aria-label="LeetCode">
+ <style>@media(prefers-reduced-motion:no-preference){.go{animation:go 3.8s ease-in-out infinite}}@keyframes go{0%,60%,96%,100%{transform:translate(0,0)}78%{transform:translate(4px,-4px)}}</style>
+ <rect width="336" height="84" rx="12" fill="#13162f"/><rect x="1" y="1" width="334" height="82" rx="11" stroke="#ffbd93" stroke-opacity=".45" stroke-width="2" fill="none"/>
+ <g stroke="#ffbd93" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="4">
+ <path d="M47 20 26 41l19 19m10-33-9 28m16-21 9 7-13 12"/><path class="go" d="M281 52l21-21m-20 0h20v20"/></g>
+ <text x="170" y="54" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="bold" fill="#ffbd93" text-anchor="middle">LeetCode</text>
+</svg>

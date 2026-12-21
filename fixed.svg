@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="194" viewBox="0 0 1080 194" role="img" aria-label="Regression test passed. The old score was cleared and the diagnostics were kept.">
+<style>
+ text{font:30px Menlo,Consolas,monospace;fill:#e7ebff}
+ @media(prefers-reduced-motion:no-preference){.mark{stroke-dasharray:110;animation:draw 4s infinite} .bar{animation:grow 4s infinite;transform-origin:left}}
+ @keyframes grow{0%{transform:scaleX(.04)}40%,100%{transform:scaleX(1)}}
+ @keyframes draw{0%,40%{stroke-dashoffset:110}60%,100%{stroke-dashoffset:0}}
+</style>
+<rect width="1080" height="194" rx="16" fill="#10132b"/><rect x="14" y="178" width="1052" height="5" rx="2" fill="#2a315d"/>
+<rect class="bar" x="14" y="178" width="1052" height="5" rx="2" fill="#67ffd2"/>
+<circle cx="100" cy="89" r="53" fill="#153947" stroke="#67ffd2" stroke-width="3"/>
+<path class="mark" d="M72 91l19 20 38-44" stroke="#67ffd2" fill="none" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="200" y="58" style="font-weight:bold;fill:#67ffd2">Regression passed</text><text x="200" y="104">reward.json</text><text x="200" y="149">info.json</text><text x="560" y="104">Old score removed</text><text x="560" y="149">Diagnostics kept</text></svg>

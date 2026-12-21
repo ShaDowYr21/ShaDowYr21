@@ -1,0 +1,62 @@
+<svg viewBox="0 0 1080 274" width="1080" height="274" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="t d">
+<title id="t">Four units travel from West to East at 10:00</title>
+<desc id="d">The west warehouse counted at 11:00. The east warehouse counted at 09:00. Which stock count needs updating?</desc>
+<defs>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.4" fill="#9396f7" opacity=".22"/></pattern>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#10132b"/><stop offset="1" stop-color="#26235a"/></linearGradient>
+  <linearGradient id="roof" x2=".9" y2="0"><stop stop-color="#9782fd"/><stop offset="1" stop-color="#5954c6"/></linearGradient>
+  <linearGradient id="goods" x2=".2" y2="1"><stop stop-color="#fdd69f"/><stop offset="1" stop-color="#ef9a71"/></linearGradient>
+  <path id="star" fill="#e6e1ff" d="M0 -8 2 -2 8 0 2 2 0 8 -2 2 -8 0 -2 -2Z"/>
+  <g id="depot">
+    <path fill="#454599" d="M-100 0v-89l64-31H46l54 32V0Z"/>
+    <path fill="url(#roof)" d="M-37-129h85l62 37v9H23Z"/>
+    <path fill="#7970df" d="M-100 0v-89l62-35 61 35V0Z"/>
+    <path d="M-109-84-38-125 30-84" fill="none" stroke="#c2afff" stroke-linejoin="round" stroke-width="9"/>
+    <path d="M-83 0v-64H6V0" stroke="#a79cff" stroke-width="6" fill="#292558"/>
+    <path stroke="#574f99" stroke-width="6" d="M-80-55H3M-80-45H3M-80-35H3"/>
+    <path fill="#191939" d="M-80-26H3V0H-80Z"/>
+    <path fill="#897ce5" d="M41-58h39V0H41Z"/>
+    <path fill="#242360" d="M47-52h27V0H47Z"/>
+    <path fill="#ffcf98" d="M47-52h27v18H47Z M-53-91h29v14h-29Z"/>
+    <path stroke="#6955ad" stroke-width="3.5" d="M60-56v25M-38-93v18"/>
+    <path stroke="#a195ff" d="M26-78V0M95-78V0" stroke-width="4"/>
+    <path fill="#fba382" d="M-57-24h22V0h-22ZM-29-24h22V0h-22Z"/>
+    <path stroke="#ffe7ab" d="M-46-24v9M-18-24v9" stroke-width="6"/>
+  </g>
+  <g id="tire"><circle r="14" fill="#0a1027" stroke="#111630" stroke-width="2"/><circle r="7" fill="#aeacdf"/><circle r="3" fill="#525495"/></g>
+  <g id="crate"><rect width="30" height="33" rx="2" fill="url(#goods)"/><path fill="#fff0b7" d="M11 0h8v14l-4-3-4 3Z"/><path fill="#ba6e60" d="M4 25h9v3H4Z"/></g>
+</defs>
+<style>
+ text {font-family:Arial,Helvetica,sans-serif;text-anchor:middle;font-weight:700}
+ .time{font-family:Menlo,Consolas,monospace;fill:#fcf5ff;font-size:36px}
+ @media (prefers-reduced-motion:no-preference) {
+ .drive {animation:go 6.5s cubic-bezier(.45,.02,.55,.98) infinite}
+ .spark {animation:glow 3s ease-in-out infinite alternate}
+ .route {animation:march 1.5s linear infinite} .light {animation:glow 1.8s infinite alternate}
+ }
+ @keyframes go{0%,12%{transform:translateX(-184px);opacity:1}76%,90%{transform:translateX(184px);opacity:1}94%{opacity:0;transform:translateX(184px)}95%{opacity:0;transform:translateX(-184px)}100%{opacity:1;transform:translateX(-184px)}}
+ @keyframes march{to{stroke-dashoffset:-40}}
+ @keyframes glow{0%{opacity:.3}100%{opacity:1}}
+</style>
+<rect width="1080" height="274" rx="19" fill="url(#sky)"/>
+<rect width="1080" height="274" rx="19" fill="url(#dots)"/>
+<path fill="#161839" d="M0 149H30V97H70V149H232V121H284V133H326V118H350V90H398V135H423V153H630V118H664V151H697V110H743V134H802V112H875V145H1002V109H1053V157H1080V274H0Z"/>
+<g class="spark"><use xlink:href="#star" x="68" y="41"/><use xlink:href="#star" x="303" y="65"/><use xlink:href="#star" x="780" y="73"/><use xlink:href="#star" x="832" y="33"/><use xlink:href="#star" x="1004" y="49"/></g>
+<g transform="translate(164 187)"><use xlink:href="#depot"/></g>
+<g transform="translate(916 187) scale(-1 1)"><use xlink:href="#depot"/></g>
+<path d="M0 188H1080" stroke="#696196" stroke-width="5"/>
+<path class="route" d="M263 205H817" stroke="#8c90c5" stroke-width="4" stroke-dasharray="20 20"/>
+<g fill="#f9f6ff" font-size="35"><text x="164" y="43">West</text><text x="916" y="43">East</text></g>
+<g fill="#6ff7ce" font-size="36"><text x="540" y="54">4 units at 10:00</text></g>
+<path d="M393 80H685l-13-10m13 10-13 10" fill="none" stroke="#6ff7ce" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(540 173)"><g class="drive">
+ <rect x="-93" y="-11" width="177" height="16" rx="4" fill="#9d99df"/>
+ <use xlink:href="#crate" x="-90" y="-46"/><use xlink:href="#crate" x="-57" y="-46"/><use xlink:href="#crate" x="-24" y="-46"/><use xlink:href="#crate" x="9" y="-46"/>
+ <path fill="#6cf8cf" d="M42-56H72L89-31V2H42Z"/><path fill="#315779" d="M51-48h17l12 20H51Z"/>
+ <path fill="#bffbea" d="M56-47h9L54-29h-3v-9Z"/><path fill="#188e82" d="M42-7h47v10H42Z"/>
+ <rect class="light" x="81" y="-19" width="10" height="8" fill="#ffffbd"/>
+ <use xlink:href="#tire" x="-68" y="5"/><use xlink:href="#tire" x="-34" y="5"/><use xlink:href="#tire" x="63" y="5"/>
+</g></g>
+<path fill="#10132b" d="M0 214h1080v41q0 19-19 19H19Q0 274 0 255Z"/>
+<g class="time"><text x="182" y="255">Count 11:00</text><text x="898" y="255">Count 09:00</text></g>
+</svg>

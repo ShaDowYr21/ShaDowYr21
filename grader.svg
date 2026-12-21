@@ -1,0 +1,44 @@
+<svg width="1080" height="360" viewBox="0 0 1080 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="name detail">
+<title id="name">Would you trust this score?</title>
+<desc id="detail">One run saves a score of one. The next run leaves three criteria unresolved. Its folder still contains the previous reward.</desc>
+<defs>
+ <linearGradient id="go" x2="1" y2="0"><stop stop-color="#151736"/><stop offset="1" stop-color="#23224b"/></linearGradient>
+ <pattern id="screen" width="16" height="7" patternUnits="userSpaceOnUse"><rect width="16" height="2" fill="#acbaff" opacity=".04"/></pattern>
+</defs>
+<style>
+text{font-family:Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:32px;letter-spacing:-.5px;fill:#dddffd}
+text.s{font-size:28px;font-weight:bold;fill:#bcc0ed}
+text.g{fill:#72fed4}text.r{fill:#ffa496}text.v{fill:#c7adff}
+@media(prefers-reduced-motion:no-preference){
+  .i{animation:blink 1s step-end infinite}.cursor{animation:scan 8s infinite}.line{animation:highlight 8s infinite}
+  .one{animation:one 8s infinite}.two{animation:two 8s infinite}.three{animation:three 8s infinite}
+  .signal{animation:pulse 2s ease-in-out infinite}.ask{animation:ask 8s infinite}
+}
+@keyframes blink{60%{opacity:0}}
+@keyframes scan{0%,18%,100%{transform:translateY(0)}23%,39%{transform:translateY(55px)}44%,60%{transform:translateY(110px)}65%,94%{transform:translateY(165px)}}
+@keyframes highlight{0%,18%,100%{transform:translateY(0)}23%,39%{transform:translateY(55px)}44%,60%{transform:translateY(110px)}65%,94%{transform:translateY(165px)}}
+@keyframes one{0%,20%,99%,100%{opacity:.24}23%,96%{opacity:1}}
+@keyframes two{0%,33%,99%,100%{opacity:.24}36%,96%{opacity:1}}
+@keyframes three{0%,46%,99%,100%{opacity:.24}49%,96%{opacity:1}}
+@keyframes pulse{50%{opacity:.25}}
+@keyframes ask{0%,60%,100%{fill:#c2c7ff}65%,95%{fill:#ffb19b}}
+</style>
+<rect width="1080" height="360" rx="19" fill="#0d1125"/>
+<rect width="1080" height="360" rx="19" fill="url(#screen)"/>
+<path d="M0 19Q0 0 19 0H1061Q1080 0 1080 19V68H0Z" fill="url(#go)"/>
+<circle cx="39" cy="34" r="9" fill="#ff8b96"/><circle cx="68" cy="34" r="9" fill="#ffca80"/><circle cx="97" cy="34" r="9" fill="#6dfdd1"/>
+<text x="139" y="44" class="s">grader.py</text>
+<text x="1035" y="44" text-anchor="end" class="s">results / reward.json</text>
+<rect class="line" x="34" y="92" width="1012" height="51" rx="6" fill="#a29cff" opacity=".12"/>
+<rect class="cursor" x="34" y="92" width="5" height="51" rx="2" fill="#68ffce"/>
+<g text-anchor="end"><text class="v" x="164" y="129">RUN 01</text><text class="v" x="164" y="184">RUN 02</text></g>
+<text x="220" y="129">Saved reward</text><text x="996" y="129" text-anchor="end" class="g">1.000</text>
+<text x="220" y="184">Unresolved criteria</text>
+<g stroke="#fc8e92" stroke-width="5" stroke-linecap="round" fill="none">
+<path class="one" d="M852 160l21 21m0-21-21 21"/><path class="two" d="M912 160l21 21m0-21-21 21"/><path class="three" d="M973 160l21 21m0-21-21 21"/>
+</g>
+<text x="220" y="239">New result</text><text class="r" x="996" y="239" text-anchor="end">No score</text>
+<text class="g" x="57" y="294">&gt;_</text><text x="220" y="294">Score on disk</text><text class="ask" x="996" y="294" text-anchor="end">1.000</text>
+<rect class="i" x="1010" y="268" width="15" height="30" fill="#6ff7d1"/>
+<path d="M0 339H1080" stroke="#646794" stroke-width="1"/>
+</svg>

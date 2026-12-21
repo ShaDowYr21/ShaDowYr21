@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="218" viewBox="0 0 1080 218" role="img" aria-labelledby="title desc">
+  <title id="title">Benchmark work at Mercor and Handshake AI</title>
+  <desc id="desc">Over 140 hours of benchmark review at Mercor. All four of my data engineering tasks merged at Mercor. Twenty Terminal-Bench task submissions at Handshake AI.</desc>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#beb7ff" stroke-opacity=".075" stroke-width="1.5"/>
+      <rect x="9" y="9" width="2" height="2" fill="#b0abff" opacity=".17"/>
+    </pattern>
+    <linearGradient id="panel" x2="0" y2="1">
+      <stop stop-color="#171b3b"/><stop offset="1" stop-color="#0e1028"/>
+    </linearGradient>
+    <radialGradient id="mint"><stop stop-color="#15d7b6" stop-opacity=".42"/><stop offset="1" stop-color="#01c997" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sun"><stop stop-color="#ff7976" stop-opacity=".4"/><stop offset="1" stop-color="#ff6773" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sky"><stop stop-color="#8b6bff" stop-opacity=".56"/><stop offset="1" stop-color="#776aff" stop-opacity="0"/></radialGradient>
+    <path id="card" d="M18 2H330Q346 2 346 18V200Q346 216 330 216H18Q2 216 2 200V18Q2 2 18 2Z"/>
+    <g id="face">
+      <use xlink:href="#card" fill="url(#panel)"/>
+      <use xlink:href="#card" fill="url(#grid)"/>
+      <path d="M26 144H322" stroke="#aca4ec" opacity=".22" stroke-width="2"/>
+    </g>
+    <g id="edge" fill="none" stroke="currentColor" stroke-linecap="round">
+      <use xlink:href="#card" opacity=".42" stroke-width="3"/>
+      <use xlink:href="#card" class="pulse" opacity=".32" stroke-width="5" stroke-dasharray="100 990"/>
+      <use xlink:href="#card" class="pulse" stroke-width="3" stroke-dasharray="46 1044"/>
+    </g>
+    <path id="spark" fill="#fffbe8" d="M-2-10H2V-5H5V-2H10V2H5V5H2V10H-2V5H-5V2H-10V-2H-5V-5H-2Z"/>
+  </defs>
+  <style>
+    .big{font:800 80px Arial,Helvetica,sans-serif;letter-spacing:-3px;text-anchor:middle}
+    .caption{font:700 33px Arial,Helvetica,sans-serif;letter-spacing:-.65px;text-anchor:middle;fill:#f4f2ff}
+    @media (prefers-reduced-motion:no-preference){
+      .pulse{animation:circuit 5.8s linear infinite}
+      .hand{animation:tick 6s steps(12,end) infinite}
+      .signal{animation:merge 3.2s ease-in-out infinite}
+      .cursor{animation:blink 1.3s steps(2,end) infinite}
+      .twinkle{animation:star 2.8s ease-in-out infinite}
+      .drift{animation:float 3.6s ease-in-out infinite}
+      .two{animation-delay:-1.8s}
+      .three{animation-delay:-.85s}
+    }
+    @keyframes circuit{to{stroke-dashoffset:-1090}}
+    @keyframes tick{to{transform:rotate(360deg)}}
+    @keyframes merge{
+      0%,8%{transform:translate(0,0);opacity:0}
+      14%{transform:translate(0,0);opacity:1}
+      30%{transform:translate(0,-14px)}
+      50%{transform:translate(-48px,-41px)}
+      68%{transform:translate(-48px,-65px);opacity:1}
+      77%,100%{transform:translate(-48px,-65px);opacity:0}
+    }
+    @keyframes blink{0%,35%,100%{opacity:1}60%,90%{opacity:.12}}
+    @keyframes star{0%,30%,100%{opacity:.25;transform:scale(.52)}55%{opacity:1;transform:scale(1.13)}}
+    @keyframes float{0%,100%{transform:translateY(2px)}50%{transform:translateY(-4px)}}
+  </style>
+  <g>
+    <use xlink:href="#face"/>
+    <ellipse cx="71" cy="78" rx="70" ry="76" fill="url(#mint)"/>
+    <use xlink:href="#edge" color="#58f5cb"/>
+    <g transform="translate(71 82)">
+      <path fill="#1cab97" d="M-11-55H11V-43H5V-36H-5V-43H-11ZM25-32L33-40L41-32L33-24Z"/>
+      <path fill="#b5fff1" d="M-12-56H12V-50H-12ZM32-41H37V-36H32Z"/>
+      <path fill="#289493" d="M-18-38H18V-32H30V-22H40V-10H45V16H40V28H30V38H18V44H-18V38H-30V28H-40V16H-45V-10H-40V-22H-30V-32H-18Z"/>
+      <path fill="#61fad3" d="M-18-42H18V-36H30V-26H40V-14H45V12H40V24H30V34H18V40H-18V34H-30V24H-40V12H-45V-14H-40V-26H-30V-36H-18Z"/>
+      <path fill="#122a43" d="M-15-34H15V-28H25V-20H32V-10H37V9H32V18H25V26H15V32H-15V26H-25V18H-32V9H-37V-10H-32V-20H-25V-28H-15Z"/>
+      <path fill="#d1fff4" d="M-16-42H10V-37H-16ZM-28-36H-17V-31H-28ZM-40-25H-35V-15H-40Z"/>
+      <path fill="#6bdec7" d="M-2-30H2V-23H-2ZM-2 22H2V29H-2ZM-32-3H-26V2H-32ZM26-3H32V2H26Z"/>
+      <path d="M0 0H-12V-6H-17" fill="none" stroke="#8a9dff" stroke-width="6"/>
+      <path class="hand" fill="#73ffdb" d="M-3-25H3V3H-3Z"/>
+      <path fill="#edfff8" d="M-5-5H5V5H-5Z"/>
+    </g>
+    <g transform="translate(27 42)"><use class="twinkle" xlink:href="#spark"/></g>
+    <text class="big" x="222" y="107" fill="#68f6d0">140+<tspan font-size="51" letter-spacing="0"> h</tspan></text>
+    <text class="caption" x="174" y="189">Benchmark review</text>
+  </g>
+  <g transform="translate(366)">
+    <use xlink:href="#face"/>
+    <ellipse cx="77" cy="78" rx="76" ry="76" fill="url(#sun)"/>
+    <use xlink:href="#edge" color="#ff958b"/>
+    <g transform="translate(53 108)">
+      <path d="M0 0V-65M48 0V-14L0-41" fill="none" stroke="#a74972" stroke-width="13" transform="translate(0 4)"/>
+      <path d="M0 0V-65M48 0V-14L0-41" fill="none" stroke="#ff948b" stroke-width="10"/>
+      <g fill="#ff958b">
+        <path id="node" d="M-9-16H9V-10H15V9H9V15H-9V9H-15V-10H-9Z"/>
+        <use xlink:href="#node" y="-65"/>
+        <use xlink:href="#node" x="48"/>
+      </g>
+      <path fill="#402848" d="M-6-6H6V6H-6ZM-6-71H6V-59H-6ZM42-6H54V6H42Z"/>
+      <path fill="#ffd3b7" d="M-9-16H7V-11H-9ZM39-16H55V-11H39ZM-9-81H7V-76H-9Z"/>
+      <g transform="translate(48 0)"><rect class="signal" x="-6" y="-6" width="12" height="12" fill="#fff9c9"/></g>
+      <path fill="#ffcf8b" d="M26-58H33V-51H40V-58H47V-65H54V-72H61V-58H54V-51H47V-44H40V-37H33V-44H26Z"/>
+    </g>
+    <g transform="translate(116 68)"><use class="twinkle two" xlink:href="#spark"/></g>
+    <text class="big" x="224" y="107" fill="#ffac96">4 / 4</text>
+    <text class="caption" x="174" y="189">Tasks merged</text>
+  </g>
+  <g transform="translate(732)">
+    <use xlink:href="#face"/>
+    <ellipse cx="92" cy="78" rx="91" ry="76" fill="url(#sky)"/>
+    <use xlink:href="#edge" color="#ae9bff"/>
+    <g transform="translate(92 77)">
+      <g class="drift">
+        <path fill="#6653c2" d="M-46-32H46V-26H52V33H46V39H-46V33H-52V-26H-46Z"/>
+        <path fill="#baa8ff" d="M-46-38H46V-32H52V27H46V33H-46V27H-52V-32H-46Z"/>
+        <path fill="#251c4d" d="M-44-16H44V24H-44Z"/>
+        <path fill="#f7eeff" d="M-44-32H-37V-25H-44ZM-31-32H-24V-25H-31ZM-18-32H-11V-25H-18Z"/>
+        <path fill="#60f8d6" d="M-30-10H-22V-4H-14V2H-7V9H-14V15H-22V20H-30V11H-22V8H-16V3H-22V0H-30Z"/>
+        <path class="cursor" fill="#eadbff" d="M2 10H28V18H2Z"/>
+      </g>
+    </g>
+    <g transform="translate(146 35)"><use class="twinkle three" xlink:href="#spark"/></g>
+    <text class="big" x="233" y="107" fill="#c3afff">20</text>
+    <text class="caption" x="174" y="189">Terminal-Bench</text>
+  </g>
+</svg>

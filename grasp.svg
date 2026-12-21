@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="326" viewBox="0 0 1080 326" role="img" aria-labelledby="title desc">
+  <title id="title">When does contact count as a grasp?</title>
+  <desc id="desc">A cup is brushed in passing. A butter knife and a jam jar are each grasped. The timeline marks the brief touch with a single coral dot and the two grasps with mint bars.</desc>
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#a093ff" stroke-opacity=".092" stroke-width="1.5"/>
+      <circle r="1.5" fill="#a093ff" opacity=".22"/>
+    </pattern>
+    <radialGradient id="light">
+      <stop stop-color="#6955d0" stop-opacity=".37"/>
+      <stop offset="1" stop-color="#4b419a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="clay">
+      <stop stop-color="#c05873"/><stop offset=".18" stop-color="#fc8a83"/>
+      <stop offset=".51" stop-color="#ed7478"/><stop offset="1" stop-color="#a13d61"/>
+    </linearGradient>
+    <linearGradient id="blade" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#fff"/><stop offset=".48" stop-color="#beccf3"/><stop offset="1" stop-color="#7686c7"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#ffda9a"/><stop offset=".4" stop-color="#e49263"/><stop offset="1" stop-color="#914265"/>
+    </linearGradient>
+    <linearGradient id="glass">
+      <stop stop-color="#777aba"/><stop offset=".14" stop-color="#ecefff"/><stop offset=".29" stop-color="#abb6ef"/>
+      <stop offset=".72" stop-color="#555899"/><stop offset=".94" stop-color="#bec9f3"/><stop offset="1" stop-color="#8187bd"/>
+    </linearGradient>
+    <linearGradient id="berry">
+      <stop stop-color="#7c275c"/><stop offset=".38" stop-color="#d4376b"/><stop offset="1" stop-color="#731e58"/>
+    </linearGradient>
+    <pattern id="gingham" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(-10)">
+      <path fill="#ffe8cf" d="M0 0H20V20H0Z"/>
+      <path fill="#ee6880" opacity=".65" d="M0 0H10V20H0Z"/>
+      <path fill="#dc3d6a" opacity=".62" d="M0 0H20V10H0Z"/>
+    </pattern>
+    <pattern id="ticks" width="20" height="9" patternUnits="userSpaceOnUse">
+      <path d="M0 0V9" stroke="#8b81c4" stroke-width="3"/>
+    </pattern>
+    <g id="field">
+      <ellipse rx="166" ry="140" fill="url(#light)"/>
+      <ellipse cy="62" rx="81" ry="10" fill="#080b20" opacity=".75"/>
+    </g>
+    <path id="bracket" d="M-90-76h-21q-9 0-9 9v19m0 98v18q0 9 9 9h21m180 0h21q9 0 9-9V50m0-98v-19q0-9-9-9H90" fill="none" stroke-width="3.5" stroke-linecap="round"/>
+    <g id="accept">
+      <circle cx="-61" cy="-12" r="14" fill="#58f5cb" fill-opacity=".12" stroke="#58f5cb" stroke-width="2"/>
+      <path d="m-68-12 5 5 9-10" fill="none" stroke="#58f5cb" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="17" fill="#ecfffa" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="700">Grasp</text>
+    </g>
+    <path id="spark" d="M0-12Q1-1 10 0Q1 1 0 12Q-1 1-10 0Q-1-1 0-12" fill="#f2fffe"/>
+  </defs>
+  <style>
+    .cup,.knife,.jar{opacity:.6}
+    .head{opacity:0}
+    @media (prefers-reduced-motion: no-preference) {
+      .head{animation:play 7s linear infinite}
+      .cup{animation:tap 7s ease-in-out infinite}
+      .knife{animation:hold 7s ease-in-out infinite}
+      .jar{animation:hold 7s 2.5s ease-in-out infinite}
+      .lift{animation:lift 7s ease-in-out infinite}
+      .later{animation-delay:2.5s}
+      .steam{animation:steam 2.8s ease-in-out infinite}
+      .shine{animation:shine 3.5s ease-in-out infinite}
+    }
+    @keyframes play {
+      0%{transform:translateX(0);opacity:0}
+      3%,97%{opacity:1}
+      100%{transform:translateX(1000px);opacity:0}
+    }
+    @keyframes tap{0%,8%,20%,100%{opacity:.38}13%,15%{opacity:1}}
+    @keyframes hold{0%,35%,65%,100%{opacity:.36}39%,61%{opacity:1}}
+    @keyframes lift{0%,36%,64%,100%{transform:translateY(0)}40%,60%{transform:translateY(-8px)}}
+    @keyframes steam{0%,100%{opacity:.35;transform:translateY(2px)}50%{opacity:.9;transform:translateY(-4px)}}
+    @keyframes shine{0%,39%,70%,100%{opacity:.15}54%{opacity:1}}
+  </style>
+  <rect width="1080" height="326" rx="18" fill="#10132b"/>
+  <rect width="1080" height="326" rx="18" fill="url(#grid)"/>
+  <path d="M360 33v211M720 33v211" stroke="#534b86" stroke-dasharray="3 8" stroke-width="2" opacity=".8"/>
+  <g transform="translate(180 108)">
+    <use xlink:href="#field"/>
+    <use xlink:href="#bracket" stroke="#ff948b" class="cup"/>
+    <ellipse cy="53" rx="87" ry="12" fill="#564176"/>
+    <ellipse cy="49" rx="86" ry="12" fill="#a793da"/>
+    <ellipse cy="47" rx="73" ry="9" fill="#685283"/>
+    <path d="M38-14C93-40 91 25 42 24" fill="none" stroke="#b04c69" stroke-width="16"/>
+    <path d="M41-16C92-40 92 19 43 21" fill="none" stroke="#ff9b88" stroke-width="10"/>
+    <path d="M-66-24Q-65 34-43 45Q-13 55 17 45Q39 33 40-24Z" fill="url(#clay)"/>
+    <ellipse cx="-13" cy="-24" rx="53" ry="13" fill="#ffd2b4"/>
+    <ellipse cx="-13" cy="-23" rx="47" ry="9" fill="#542b43"/>
+    <ellipse cx="-13" cy="-21" rx="42" ry="6.5" fill="#9a4f46"/>
+    <path d="M-36-22Q-18-31 6-23Q-15-26-13-20Q6-25 18-21Q-4-21-10-17Q-17-22-36-22Z" fill="#ffd7af"/>
+    <path d="M-55-6q1 16 7 24" fill="none" stroke="#ffc7a6" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-12 30C-41 12-18 1-12 12C-3 1 16 13-12 30Z" fill="#ffe7cf"/>
+    <g class="steam" fill="none" stroke="#ffd9cb" stroke-width="3.5" stroke-linecap="round">
+      <path d="M-29-43c-10-10 8-10 1-20M-12-44c-9-11 11-11 1-24M7-43c-9-8 7-10 1-17"/>
+    </g>
+  </g>
+  <g transform="translate(540 108)">
+    <use xlink:href="#field"/>
+    <use xlink:href="#bracket" stroke="#58f5cb" class="knife"/>
+    <g class="lift">
+      <g transform="rotate(-34)">
+        <path d="M-19-7Q8-8 40-14Q104-27 107-4Q108 8 88 11Q55 16 0 9L-19 8Z" fill="url(#blade)" stroke="#dbe6ff" stroke-width="2"/>
+        <path d="M-5 7Q47 11 90 6Q99 6 105 1Q101 10 86 11Q50 15-5 8Z" fill="#fff"/>
+        <path d="M22-11l18-3L19 9H3ZM48-15l7-1L34 9H28Z" fill="#fff" opacity=".5"/>
+        <path d="M-106-1Q-106-19-85-16L-13-9V9Q-50 9-86 14Q-106 17-106-1Z" fill="url(#wood)" stroke="#fdbe91" stroke-width="2"/>
+        <path d="M-98-5Q-93-13-81-10L-29-5" fill="none" stroke="#ffe8ae" stroke-width="3" stroke-linecap="round"/>
+        <path d="M-22-10h12v20h-12Z" fill="#796cab"/>
+        <path d="M-20-10h6v20h-6Z" fill="#efeeff"/>
+        <g fill="#ffedc6" stroke="#784360" stroke-width="1.5"><circle cx="-82" r="4"/><circle cx="-42" r="3.5"/></g>
+      </g>
+      <g class="shine">
+        <use xlink:href="#spark" x="35" y="-49"/>
+        <use xlink:href="#spark" transform="translate(85 -21) scale(.62)"/>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(900 108)">
+    <use xlink:href="#field"/>
+    <use xlink:href="#bracket" stroke="#58f5cb" class="jar"/>
+    <g class="lift later">
+      <path d="M-42-40H42V-31Q55-24 55-12V45Q55 64 36 64H-36Q-55 64-55 45V-12Q-55-24-42-31Z" fill="url(#glass)"/>
+      <rect x="-49" y="-19" width="98" height="75" rx="12" fill="url(#berry)"/>
+      <path d="M-49-12Q-46-24-33-24H34Q44-24 49-12Q22-17-1-11Q-22-8-49-12Z" fill="#ef5170"/>
+      <path d="M-47-3Q0 3 47-3V40Q0 48-47 40Z" fill="#ffe6b5"/>
+      <path d="M-47 2Q0 8 47 2M-47 35Q0 42 47 35" stroke="#be7860" stroke-width="2" fill="none"/>
+      <ellipse cy="20" rx="26" ry="25" fill="#fff3dc" stroke="#efa16e" stroke-width="2"/>
+      <path d="M0 35C-2 35-14 24-14 17C-14 5 14 5 14 17C14 24 2 35 0 35Z" fill="#d93761"/>
+      <path d="M0 11Q1-1 11 1Q10 8 4 10Q13 6 17 14L5 13L0 18L-4 13L-16 15Q-14 6-6 9Q-10 6-10 2Q-3 1 0 11" fill="#179878"/>
+      <path d="M-7 18v3M7 18v3M0 25v2" stroke="#ffd0a2" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-42-58Q0-64 42-58L45-45L60-25Q52-15 39-24Q28-16 20-23Q8-16 0-24Q-11-15-22-23Q-36-15-43-23Q-55-17-61-26L-45-45Z" fill="url(#gingham)" stroke="#ffcfbe" stroke-width="2"/>
+      <path d="M-46-44Q0-38 46-44" fill="none" stroke="#802849" stroke-width="5"/>
+      <path d="M-46-46Q0-40 46-46" fill="none" stroke="#ffbb77" stroke-width="3"/>
+      <path d="M-43-7V19M-43 29V35" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".74"/>
+    </g>
+  </g>
+  <g transform="translate(180 242)">
+    <circle cx="-61" cy="-12" r="14" fill="#ff948b" fill-opacity=".13" stroke="#ff948b" stroke-width="2"/>
+    <path d="M-67-12h12" stroke="#ff948b" stroke-width="3.6" stroke-linecap="round"/>
+    <text x="17" fill="#ffe5df" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="700">Touch</text>
+  </g>
+  <use xlink:href="#accept" x="540" y="242"/>
+  <use xlink:href="#accept" x="900" y="242"/>
+  <path d="M40 280H1040" fill="none" stroke="#474571" stroke-width="5" stroke-linecap="round"/>
+  <rect x="40" y="290" width="1001" height="7" fill="url(#ticks)"/>
+  <circle cx="180" cy="280" r="15" fill="#ff948b" opacity=".18"/>
+  <circle cx="180" cy="280" r="8" fill="#ff948b"/>
+  <g fill="#58f5cb">
+    <rect x="420" y="274" width="240" height="12" rx="6"/>
+    <rect x="780" y="274" width="240" height="12" rx="6"/>
+  </g>
+  <g class="head">
+    <path d="M40 269V301" stroke="#f6fbff" stroke-width="3"/>
+    <path d="M31 262H49L40 273Z" fill="#f6fbff"/>
+  </g>
+</svg>
